@@ -184,7 +184,7 @@ export default function Hero() {
                 <div className="flex items-center gap-2 rounded-lg px-3 py-1.5 text-[11px] max-w-[220px] w-full justify-center"
                   style={{ background: 'var(--bg-card)', border: '1px solid var(--border)', color: 'var(--fg-placeholder)' }}>
                   <div className="w-2 h-2 rounded-full bg-[#22c55e]" />
-                  synth.ai/workspace
+                  fusionlabs.ai/workspace
                 </div>
               </div>
               <div className="w-16" />
